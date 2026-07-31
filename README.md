@@ -1,5 +1,5 @@
 ## Hello there 👋
-### My name is Baptoo, young creative developer based in Rouen, France 🇫🇷
+### I'm Baptoo, young developer based in Rouen, France 🇫🇷
 
 🌐 **Portfolio :** [Baptoo-baptoo.fr](https://Baptoo-baptoo.fr/)
 
