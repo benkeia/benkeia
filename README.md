@@ -1,8 +1,6 @@
 ## Hello there 👋
 ### I'm Baptoo, young developer based in Rouen, France 🇫🇷
 
-🌐 **Portfolio :** [Baptoo-baptoo.fr](https://Baptoo-baptoo.fr/)
-
 ---
 
 ## 🛠️ I'm comfortable using : 
